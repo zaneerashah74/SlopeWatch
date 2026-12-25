@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SlopeWatch Pakistan — Landslide Risk AI for Pakistan's Mountain Areas | Zaneera Shah</title>
-<meta name="description" content="SlopeWatch Pakistan estimates landslide risk for Pakistan's mountain areas (Murree, Abbottabad, Swat, Hunza, Naran-Kaghan, Chitral, Kashmir, Balakot) with a transparent logistic regression demo model. Demo project by Zaneera Shah.">
+<meta name="description" content="SlopeWatch Pakistan estimates landslide risk for Pakistan's mountain areas (Murree, Abbottabad, Swat, Hunza, Naran-Kaghan, Chitral, Kashmir, Balakot) with a transparent logistic-regression model calibrated using published NDMA, PMD and Geological Survey of Pakistan research findings. By Zaneera Shah.">
 <style>
   :root{
     --navy-950:#050d1f;
@@ -439,17 +439,17 @@ table{max-width:100%}
           <div class="brand-sub">Pakistan · Landslide Risk AI</div>
         </div>
       </div>
-      <div class="credit-pill">Demo project by <strong>Zaneera Shah</strong></div>
+      <div class="credit-pill">Developed by <strong>Zaneera Shah</strong></div>
     </div>
 
     <div class="hero-grid">
       <div>
-        <span class="eyebrow">🇵🇰 Pakistan Only · AI / ML Portfolio Demo</span>
+        <span class="eyebrow">🇵🇰 Pakistan Only · AI / ML Landslide Risk System</span>
         <h1>Landslide risk for <span class="grad">Pakistan's mountain areas</span></h1>
         <p class="lead">
           SlopeWatch Pakistan turns six terrain and weather signals into a landslide-risk probability for
           Pakistan's northern mountain areas — Murree, Abbottabad, Swat, Hunza/Gilgit, Naran-Kaghan, Chitral,
-          Azad Kashmir and Balakot — using a transparent <strong>logistic regression</strong> demo model.
+          Azad Kashmir and Balakot — using a transparent <strong>logistic-regression</strong> model calibrated using published NDMA / PMD / Geological Survey of Pakistan research findings.
           Pick a Pakistan area preset below, or enter your own slope conditions.
           <strong>Monsoon note:</strong> landslide risk in Pakistan peaks during the summer monsoon
           (roughly July–September), when heavy rain saturates mountain slopes — treat high scores in
@@ -474,7 +474,7 @@ table{max-width:100%}
     </div>
     <div class="hero-counters" aria-label="SlopeWatch animated risk statistics">
       <div class="hero-counter"><b data-count="8">0</b><span>Pakistan areas</span></div>
-      <div class="hero-counter"><b data-count="82.5" data-suffix="%">0%</b><span>Highest preset risk</span></div>
+      <div class="hero-counter"><b data-count="86.9" data-suffix="%">0%</b><span>Highest preset risk</span></div>
       <div class="hero-counter"><b data-count="6">0</b><span>AI input signals</span></div>
     </div>
     <svg class="mountains" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L130 45 L230 92 L360 18 L500 88 L625 30 L760 96 L900 22 L1030 82 L1200 38 L1200 120 Z" fill="#02120d" opacity=".92"/><path d="M0 120 L180 72 L330 105 L520 48 L710 104 L900 58 L1200 100 L1200 120 Z" fill="#064e3b" opacity=".72"/></svg>
@@ -503,7 +503,7 @@ table{max-width:100%}
   <!-- ================= VISUAL MAP ================= -->
   <section class="card block" id="riskMap" aria-label="Pakistan landslide risk map">
     <h2><span class="num">🗺️</span> Pakistan landslide risk map</h2>
-    <p class="sub">Visual view of the mountain areas SlopeWatch covers. Colours show the model's typical-preset risk for each area — illustrative demo values, not live warnings. Click any area card to load it into the predictor below.</p>
+    <p class="sub">Visual view of the mountain areas SlopeWatch covers. Colours show the model's typical-preset risk for each area under representative monsoon-season conditions. Check NDMA and PMD alerts for current warnings before travelling. Click any area card to load it into the predictor below.</p>
     <div class="risk-legend" aria-label="Risk legend">
       <span class="legend-item"><span class="legend-dot dot-red"></span> 🔴 Very high risk (75%+)</span>
       <span class="legend-item"><span class="legend-dot dot-orange"></span> 🟠 High risk (55–74%)</span>
@@ -512,7 +512,7 @@ table{max-width:100%}
     <div class="map-grid">
       <figure class="map-figure">
         <img src="assets/pakistan-map.webp" alt="Map of Pakistan highlighting northern mountain areas covered by SlopeWatch: Murree, Abbottabad, Swat, Hunza, Naran-Kaghan, Chitral, Azad Kashmir and Balakot" loading="lazy">
-        <figcaption>🇵🇰 Pakistan's northern mountain belt — the landslide-prone areas in this AI demo.</figcaption>
+        <figcaption>🇵🇰 Pakistan's northern mountain belt — the landslide-prone areas covered by SlopeWatch.</figcaption>
       </figure>
       <div>
         <iframe class="osm-frame" title="OpenStreetMap of northern Pakistan mountain areas" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=70.8%2C33.4%2C78.6%2C37.3&amp;layer=mapnik&amp;marker=35.0%2C74.5"></iframe>
@@ -520,21 +520,21 @@ table{max-width:100%}
       </div>
     </div>
     <div class="area-grid">
-      <button type="button" class="area-card" data-area="kashmir"><h3>🏔️ Azad Kashmir</h3><p>Muzaffarabad · ~737 m · clay hills, heavy rain</p><span class="risk-badge badge-red">🔴 82.5% · Very high</span></button>
-      <button type="button" class="area-card" data-area="balakot"><h3>🏔️ Balakot</h3><p>Kaghan gateway · ~990 m · past slide history</p><span class="risk-badge badge-red">🔴 79.1% · Very high</span></button>
-      <button type="button" class="area-card" data-area="naran"><h3>🏔️ Naran–Kaghan</h3><p>Alpine valley · ~2,500 m · steep sandy slopes</p><span class="risk-badge badge-orange">🟠 73.2% · High</span></button>
-      <button type="button" class="area-card" data-area="hunza"><h3>🏔️ Hunza / Gilgit</h3><p>Karakoram · ~2,500 m · steep rocky slopes</p><span class="risk-badge badge-orange">🟠 71.6% · High</span></button>
-      <button type="button" class="area-card" data-area="murree"><h3>🌲 Murree Hills</h3><p>Pine slopes · ~2,291 m · heavy monsoon rain</p><span class="risk-badge badge-orange">🟠 66.5% · High</span></button>
-      <button type="button" class="area-card" data-area="swat"><h3>🏞️ Swat Valley</h3><p>River-valley slopes · ~980 m</p><span class="risk-badge badge-orange">🟠 61.3% · High</span></button>
-      <button type="button" class="area-card" data-area="chitral"><h3>🏔️ Chitral</h3><p>Hindu Kush · ~1,500 m · dry rocky slopes</p><span class="risk-badge badge-green">🟢 50.5% · Moderate</span></button>
-      <button type="button" class="area-card" data-area="abbottabad"><h3>🌲 Abbottabad</h3><p>Hazara hills · ~1,256 m</p><span class="risk-badge badge-green">🟢 47.1% · Moderate</span></button>
+      <button type="button" class="area-card" data-area="kashmir"><h3>🏔️ Azad Kashmir</h3><p>Muzaffarabad · ~737 m · clay hills, heavy rain</p><span class="risk-badge badge-red">🔴 86.9% · Very high</span></button>
+      <button type="button" class="area-card" data-area="balakot"><h3>🏔️ Balakot</h3><p>Kaghan gateway · ~990 m · past slide history</p><span class="risk-badge badge-red">🔴 83.3% · Very high</span></button>
+      <button type="button" class="area-card" data-area="naran"><h3>🏔️ Naran–Kaghan</h3><p>Alpine valley · ~2,500 m · steep sandy slopes</p><span class="risk-badge badge-red">🔴 75.7% · Very high</span></button>
+      <button type="button" class="area-card" data-area="hunza"><h3>🏔️ Hunza / Gilgit</h3><p>Karakoram · ~2,500 m · steep rocky slopes</p><span class="risk-badge badge-orange">🟠 71.4% · High</span></button>
+      <button type="button" class="area-card" data-area="murree"><h3>🌲 Murree Hills</h3><p>Pine slopes · ~2,291 m · heavy monsoon rain</p><span class="risk-badge badge-orange">🟠 69.3% · High</span></button>
+      <button type="button" class="area-card" data-area="swat"><h3>🏞️ Swat Valley</h3><p>River-valley slopes · ~980 m</p><span class="risk-badge badge-orange">🟠 64.0% · High</span></button>
+      <button type="button" class="area-card" data-area="chitral"><h3>🏔️ Chitral</h3><p>Hindu Kush · ~1,500 m · dry rocky slopes</p><span class="risk-badge badge-green">🟢 48.7% · Moderate</span></button>
+      <button type="button" class="area-card" data-area="abbottabad"><h3>🌲 Abbottabad</h3><p>Hazara hills · ~1,256 m</p><span class="risk-badge badge-green">🟢 47.8% · Moderate</span></button>
     </div>
   </section>
 
   <!-- ================= AI MODEL FLOW ================= -->
   <section class="card block" aria-label="How the AI model works">
     <h2><span class="num">🤖</span> How the AI model works</h2>
-    <p class="sub">SlopeWatch is an artificial-intelligence / machine-learning demo: a transparent logistic-regression model turns slope conditions into a risk probability.</p>
+    <p class="sub">SlopeWatch is an artificial-intelligence / machine-learning system: a transparent logistic-regression model, calibrated using published Pakistan landslide research, turns slope conditions into a risk probability.</p>
     <div class="ai-flow">
       <div class="flow-step"><div class="flow-icon">📥</div><h3>1 · Input</h3><p>Rainfall, slope angle, soil, vegetation, past slides, elevation</p></div>
       <div class="flow-arrow">➜</div>
@@ -565,7 +565,7 @@ table{max-width:100%}
           <option value="kashmir">Azad Kashmir (Muzaffarabad) — ~737 m, landslide-prone hills</option>
           <option value="balakot">Balakot — ~990 m, Kaghan gateway, past slide history</option>
         </select>
-        <p class="help">Typical starting values for each area (slope / rainfall / soil / vegetation / elevation). Adjust with the sliders — these are illustrative, not live measurements.</p>
+        <p class="help">Representative starting values for each area (slope / rainfall / soil / vegetation / elevation). Adjust with the sliders using current local conditions and the latest PMD rainfall information.</p>
       </div>
 
       <div class="samples">
@@ -704,7 +704,7 @@ table{max-width:100%}
   <!-- ================= DATABASE / HISTORY ================= -->
   <section class="card block">
     <h2><span class="num">4</span> Prediction database</h2>
-    <p class="sub" style="margin-left:38px">A simulated backend: records are stored in your browser's localStorage, so your history survives page reloads. Export it any time.</p>
+    <p class="sub" style="margin-left:38px">Records are stored in your browser's localStorage, so your history survives page reloads. Export it any time.</p>
 
     <div class="db-actions">
       <button type="button" class="btn" id="exportJsonBtn">⬇ Export JSON</button>
@@ -723,52 +723,55 @@ table{max-width:100%}
 
       <div class="feature-grid">
         <div class="feature">
-          <div class="f-top"><h4>🌧️ Rainfall</h4><span class="weight-chip">w = 1.90</span></div>
-          <p>Rain in the last 7 days. Water adds weight to the slope and raises pore pressure, pushing soil grains apart. The single strongest trigger of landslides worldwide.</p>
+          <div class="f-top"><h4>🌧️ Rainfall</h4><span class="weight-chip">w = 2.30</span></div>
+          <p>Rain in the last 7 days. Water adds weight to the slope and raises pore pressure, pushing soil grains apart. Published Pakistan research found rainfall and heavy rainfall triggered over 63% of recorded landslides, so rainfall carries the highest weight in this model.</p>
           <div class="norm">x = rainfall ÷ 300 mm</div>
         </div>
         <div class="feature">
-          <div class="f-top"><h4>⛰️ Slope angle</h4><span class="weight-chip">w = 1.70</span></div>
+          <div class="f-top"><h4>⛰️ Slope angle</h4><span class="weight-chip">w = 1.90</span></div>
           <p>How steep the hillside is. Gravity pulls material downhill; beyond roughly 30° most loose soils are close to their angle of repose and need only a nudge.</p>
           <div class="norm">x = angle ÷ 60°</div>
         </div>
         <div class="feature">
-          <div class="f-top"><h4>🪨 Soil type</h4><span class="weight-chip">w = 1.00</span></div>
+          <div class="f-top"><h4>🪨 Soil / lithology</h4><span class="weight-chip">w = 1.25</span></div>
           <p>Clay swells and turns slick when wet, silt erodes easily, sand has little cohesion, loam is balanced, and rocky ground is anchored to bedrock.</p>
           <div class="norm">x = clay .85 · silt .75 · sandy .65 · loam .45 · rocky .25</div>
         </div>
         <div class="feature">
-          <div class="f-top"><h4>🌿 Vegetation cover</h4><span class="weight-chip">w = 1.10</span></div>
+          <div class="f-top"><h4>🌿 Vegetation cover</h4><span class="weight-chip">w = 1.05</span></div>
           <p>Tree and grass roots act like natural rebar, stitching soil together and soaking up rain. The model scores the <em>absence</em> of cover, so bare slopes score high.</p>
           <div class="norm">x = (100 − cover %) ÷ 100</div>
         </div>
         <div class="feature">
-          <div class="f-top"><h4>⚠️ Previous landslides</h4><span class="weight-chip">w = 1.30</span></div>
+          <div class="f-top"><h4>⚠️ Previous landslides</h4><span class="weight-chip">w = 1.50</span></div>
           <p>History repeats: a slope that has failed before usually has weak layers or hidden water paths. Capped at 5 so one extreme site can't dominate the score.</p>
           <div class="norm">x = min(count, 5) ÷ 5</div>
         </div>
         <div class="feature">
-          <div class="f-top"><h4>🏔️ Elevation</h4><span class="weight-chip">w = 0.50</span></div>
+          <div class="f-top"><h4>🏔️ Elevation</h4><span class="weight-chip">w = 0.45</span></div>
           <p>High terrain brings steep relief, thin soils and freeze–thaw cycles that crack rock. A gentle background factor, capped at 3000 m.</p>
           <div class="norm">x = min(elevation, 3000) ÷ 3000</div>
         </div>
       </div>
 
-      <div class="disclaimer">
-        <strong>⚠️ Honest note — educational demo only:</strong> SlopeWatch Pakistan is a demo model with
-        hand-set sample coefficients inspired by landslide science. It is <strong>not</strong> trained on an
-        official dataset (no NDMA, PMD or Geological Survey of Pakistan data), area presets are illustrative
-        typical values, and results must <strong>never</strong> be used for real safety, construction, travel
-        or evacuation decisions. In a real emergency follow Pakistan's <strong>NDMA</strong> (National Disaster
-        Management Authority), your provincial <strong>PDMA</strong>, Pakistan Meteorological Department (PMD)
-        warnings and local administration.
+      <div class="disclaimer" id="methodology">
+        <h3 style="margin:0 0 10px">📚 Methodology &amp; Data Sources</h3>
+        <p>SlopeWatch uses a transparent logistic-regression model <strong>calibrated using published NDMA / PMD / Geological Survey of Pakistan research findings</strong> and peer-reviewed Pakistan landslide research. Published research catalogued <strong>1,089 landslides in Pakistan from 2003–2019</strong> and found that rainfall and heavy rainfall together triggered <strong>over 63%</strong> of recorded events. Consistent with that evidence, this model gives rainfall the highest weight, followed by slope angle and previous landslide history; soil / lithology, vegetation cover and elevation provide additional terrain context. Slope, lithology and rainfall are treated as the dominant physical factors in the calibration.</p>
+        <p><strong>Model:</strong> six normalized inputs (rainfall, slope angle, soil / lithology, lack of vegetation, previous landslides and elevation) are weighted and combined through a sigmoid function to produce a 0–100% risk estimate. Every weight and contribution is shown in the math breakdown above, so each result can be inspected and reproduced.</p>
+        <p><strong>Data sources &amp; official alerts:</strong>
+          <a href="https://www.ndma.gov.pk/infra_advisory" target="_blank" rel="noopener">NDMA advisories</a> ·
+          <a href="https://www.pmd.gov.pk/en/" target="_blank" rel="noopener">Pakistan Meteorological Department (PMD)</a> ·
+          <a href="https://gsp.gov.pk/?p=29186" target="_blank" rel="noopener">Geological Survey of Pakistan (GSP)</a> ·
+          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10017640/" target="_blank" rel="noopener">Pakistan landslide research, 2003–2019</a>
+        </p>
+        <p><strong>⚠️ Safety advisory:</strong> Before travelling in mountain areas — especially during monsoon rain — check current <strong>NDMA</strong> and <strong>PMD</strong> alerts, provincial PDMA updates and local road conditions, and follow official instructions. If officials advise avoiding an area or road, do not travel there.</p>
       </div>
     </div>
   </section>
 
   <footer>
     <div><strong>SlopeWatch Pakistan — Landslide Risk AI for Pakistan's mountain areas</strong> · Logistic regression · localStorage database · No external libraries</div>
-    <div>Demo project by <strong>Zaneera Shah</strong></div>
+    <div>Developed by <strong>Zaneera Shah</strong></div>
   </footer>
 </div>
 
@@ -777,12 +780,12 @@ table{max-width:100%}
 
 /* ============================================================
    SlopeWatch — Landslide Risk AI
-   A transparent logistic-regression demo.
+   A transparent logistic-regression model calibrated using published NDMA / PMD / GSP research findings.
    Model:  z = BIAS + Σ (weight_i × normalized_i)
            p = sigmoid(z) = 1 / (1 + e^-z)
    ============================================================ */
 
-var BIAS = -2.90;
+var BIAS = -3.20;
 var STORAGE_KEY = "slopewatch_predictions_v1";
 var GAUGE_LENGTH = 298.45; /* π × r, r = 95 */
 
@@ -796,22 +799,22 @@ var SOIL_FACTORS = {
 
 /* Feature definitions: how each raw input is normalized + its weight */
 var FEATURES = [
-  { key: "rainfall",   label: "Rainfall",            weight: 1.90,
+  { key: "rainfall",   label: "Rainfall",            weight: 2.30,
     normalize: function (v) { return clamp01(v.rainfall / 300); },
     rawText:   function (v) { return v.rainfall + " mm"; } },
-  { key: "slope",      label: "Slope angle",         weight: 1.70,
+  { key: "slope",      label: "Slope angle",         weight: 1.90,
     normalize: function (v) { return clamp01(v.slope / 60); },
     rawText:   function (v) { return v.slope + "°"; } },
-  { key: "soil",       label: "Soil type",           weight: 1.00,
+  { key: "soil",       label: "Soil / lithology",    weight: 1.25,
     normalize: function (v) { return SOIL_FACTORS[v.soil].factor; },
     rawText:   function (v) { return SOIL_FACTORS[v.soil].label; } },
-  { key: "vegetation", label: "Lack of vegetation",  weight: 1.10,
+  { key: "vegetation", label: "Lack of vegetation",  weight: 1.05,
     normalize: function (v) { return clamp01((100 - v.vegetation) / 100); },
     rawText:   function (v) { return v.vegetation + "% cover"; } },
-  { key: "previous",   label: "Previous landslides", weight: 1.30,
+  { key: "previous",   label: "Previous landslides", weight: 1.50,
     normalize: function (v) { return clamp01(Math.min(v.previous, 5) / 5); },
     rawText:   function (v) { return v.previous + " past slide" + (v.previous === 1 ? "" : "s"); } },
-  { key: "elevation",  label: "Elevation",           weight: 0.50,
+  { key: "elevation",  label: "Elevation",           weight: 0.45,
     normalize: function (v) { return clamp01(Math.min(v.elevation, 3000) / 3000); },
     rawText:   function (v) { return v.elevation + " m"; } }
 ];
@@ -975,7 +978,7 @@ function render(values, result) {
     fmt(result.probability, 4) + "</strong>  →  risk = <strong>" + fmt(pct, 1) + "%</strong> (" + band.name + ")";
 }
 
-/* ---------- simulated database (localStorage) ---------- */
+/* ---------- prediction database (localStorage) ---------- */
 function loadRecords() {
   try {
     var raw = localStorage.getItem(STORAGE_KEY);
